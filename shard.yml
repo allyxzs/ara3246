@@ -1,0 +1,10 @@
+name: ara3246
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clockmaking Batch Estimator — estimates yield, losses and material per finished piece in a clockmaking batch (ARA 3246, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3246:
+    main: src/main.cr
