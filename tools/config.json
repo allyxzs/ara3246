@@ -1,0 +1,33 @@
+{
+ "n": 3246,
+ "name": "Clockmaking Batch Estimator",
+ "function": "estimates yield, losses and material per finished piece in a clockmaking batch",
+ "palette": "#facc15",
+ "layout": "bench",
+ "port": 32460,
+ "defaults": [
+  10.0,
+  1.0,
+  5.0,
+  64.0
+ ],
+ "result": [
+  9.0,
+  1.11,
+  71.11,
+  1.0
+ ],
+ "inputs": [
+  "Material in batch (sets)",
+  "Finished pieces per unit",
+  "Loss rate (%)",
+  "Price per unit of brass gear set"
+ ],
+ "outputs": [
+  "Finished pieces",
+  "Material per piece",
+  "Material cost per piece",
+  "Pieces lost to waste"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"30\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"14\" stroke-dasharray=\"12 9\"/><circle cx=\"60\" cy=\"60\" r=\"12\" fill=\"#facc15\"/></svg>"
+}
